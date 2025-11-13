@@ -1,0 +1,16 @@
+*,*::after,*::before{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+  --dark-blue: #0C2B4E; 
+  --middle-dark-blue: #1A3D64;
+  --green: #1D546C;
+  --light-gray:#F4F4F4;
+  --black: #000000;
+  --shadow-black: rgba(0,0,0,0.1);
+  --icon-gray: #aaa;
+  --dark-shadow-black: rgba(0,0,0,0.08);
+}
